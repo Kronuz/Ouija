@@ -208,7 +208,7 @@ ch[ 625 ] = 36 ;
 	printf(" $ \n\n");
 	Pdelay(500);
 	nosound();
-	strcpy(rutina,"System has been posetioned . . .");
+	strcpy(rutina,"System has been possessed . . .");
 	textcolor(LIGHTGRAY);
 	pausado(0,1,rutina);
 	Pdelay(velocidad * 3);
@@ -1652,14 +1652,14 @@ CARACTER[205][  7] = 255; /* ÛÛÛÛÛÛÛÛ */
 	Pdelay(velocidad);
 	cprintf("Expert system database. Based on routines by Satanas\r\n");
 	Pdelay(velocidad);
-	cprintf("Programed by German M. Bravo & Victor Bravo B.\r\n");
+	cprintf("Programmed by German M. Bravo & Victor Bravo B.\r\n");
 	Pdelay(velocidad);
 	textcolor(LIGHTRED);
 	cprintf("ษออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออป\r\n");
 	cprintf("บ     WARNING: The OUIJA magick is nothing to fool with and it may expose youบ\r\n");
-	cprintf("บto psycological forces with which you cannot cope. Remember if you fool withบ\r\n");
+	cprintf("บto psychological forces with which you cannot cope. Remember if you fool withบ\r\n");
 	cprintf("บthe incantations, you were warned!   THIS  IS  NOT  A  FARCE!!!  As a formerบ\r\n");
-	cprintf("บfollower in the ways of the Occult I can guarentee the legitimacy of this.  บ\r\n");
+	cprintf("บfollower in the ways of the Occult I can guarantee the legitimacy of this.  บ\r\n");
 	cprintf("ศออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออผ\r\n");
 	textcolor(WHITE);
 	cprintf("Spiritual Answering's Virtual System  Copyright(C) 0000 - %d.\r\n",anio.da_year);
@@ -2946,9 +2946,9 @@ if(n == 26 ) {
     badguy[11]=105; 	// i
     badguy[12]=110; 	// n
     badguy[13]=115; 	// s
-    badguy[14]=97; 	// a
-    badguy[15]=105;	// i
-    badguy[16]=100; 	// d
+    badguy[14]=105; 	// i
+    badguy[15]=100;	// d
+    badguy[16]=101; 	// e
     badguy[17]=32; 	//
     badguy[18]=116; 	// t
     badguy[19]=104; 	// h
@@ -4238,7 +4238,7 @@ if(n == 12 ) {
     badquotes[24]=116; 	// t
     badquotes[25]=104; 	// h
     badquotes[26]=97; 	// a
-    badquotes[27]=116; 	// t
+    badquotes[27]=110; 	// n
     badquotes[28]=32; 	//  
     badquotes[29]=116; 	// t
     badquotes[30]=111; 	// o
@@ -5555,7 +5555,7 @@ Nel:
 		printf("o");
 		strcpy(rutina, "Don't waste your time,          ");
 		pausado(1,0,rutina);
-		strcpy(rutina, "I don't work with people like your.");
+		strcpy(rutina, "I don't work with people like you.");
 		pausado(0,1,rutina);
 		goto Fin;
 	}
