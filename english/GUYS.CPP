@@ -1042,7 +1042,7 @@ if(n == 29 ) {
         badguy[13] = 32;
         badguy[14] = 112;
         badguy[15] = 114;
-        badguy[16] = 101;
+        badguy[16] = 111;
 	badguy[17] = 102;
         badguy[18] = 101;
         badguy[19] = 116;

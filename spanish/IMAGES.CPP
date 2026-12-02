@@ -80,23 +80,23 @@ void reporterr(char type, char mess[30])
 	nosound();
 	switch (type)
 		{
-		case MemErr        : printf("An error occured allocating memory...");
+		case MemErr        : printf("An error occurred allocating memory...");
 							 break;
-		case FileReadErr   : printf("An error occured reading a file...");
+		case FileReadErr   : printf("An error occurred reading a file...");
 							 break;
-		case FileWriteErr  : printf("An error occured writing a file...");
+		case FileWriteErr  : printf("An error occurred writing a file...");
 							 break;
-		case FileMakeErr   : printf("An error occured creating a file...");
+		case FileMakeErr   : printf("An error occurred creating a file...");
 							 break;
-		case FileOpenErr   : printf("An error occured opening a file...");
+		case FileOpenErr   : printf("An error occurred opening a file...");
 							 break;
-		case FileFormatErr : printf("A file format error has occured...");
+		case FileFormatErr : printf("A file format error has occurred...");
 							 break;
-		case SecondaryErr  : printf("An error has occured in a subroutine...");
+		case SecondaryErr  : printf("An error has occurred in a subroutine...");
 							 break;
-		case UnknownErr    : printf("An unknown error has occured...");
+		case UnknownErr    : printf("An unknown error has occurred...");
 		}
-	printf(" error occured in ");
+	printf(" error occurred in ");
 	printf(mess);
 	return;
 	}
