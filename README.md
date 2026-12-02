@@ -18,8 +18,8 @@ With [DOSBox Staging](https://www.dosbox-staging.org): `dosbox ouijaen.exe`.
 
 ## Read more
 
-[Electronic Ouija Board](https://kronuz.github.io/projects/early-work/ouija/) on my blog.
+[Electronic Ouija Board](https://kronuz.com/projects/early-work/ouija/) on my blog.
 
-Part of my [early work](https://kronuz.github.io/projects/early-work/), the projects from my first website, recovered from an old backup.
+Part of my [early work](https://kronuz.com/projects/early-work/), the projects from my first website, recovered from an old backup.
 
 Released under the MIT license, see `LICENSE`.
