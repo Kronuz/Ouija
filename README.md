@@ -2,8 +2,8 @@
 
 ![The ouija board asking Sonya to respond to a question](screenshot.png)
 
-An electronic ouija board for DOS that my cousin Victor Bravo and I wrote in 1991, in C with
-Borland's compiler, as a better version of a Ouija program called *Wizard* that was going
+An electronic ouija board for DOS that my cousin Victor Bravo and I wrote in the mid-1990s, in C
+with Borland's compiler, as a better version of a Ouija program called *Wizard* that was going
 around at the time. It "possesses" your computer, introduces a wandering soul, and answers
 any question you ask it politely. The person at the keyboard writes the answers in secret:
 press `.` while typing "Sonya, please respond to the following question" and whatever you type
